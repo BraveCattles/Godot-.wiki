@@ -1,13 +1,1 @@
-![Image](https://github.com/BraveCattles/Godot-/blob/main/Image/photo.png)
-
-LineEdit2获取Control的节点的方法：   (获取父节点的子节点的属性)
-var no :Control =get_node("../../../Node2D/Control")
-
-Node2D获取Button的节点的方法：   (获取子节点的属性)
-var no:Button =get_node("Node2D2/Node2D5/Button")
-
-Button获取Node2D的节点的方法：   (获取父节点的属性)
-var no:Node2D=get_node("../../..")
-
-LineEdit2获取LineEdit1的节点的方法：    (获取同类节点的属性)
-var no:LineEdit=get_node("../LineEdit1")
+![01](https://github.com/BraveCattles/Godot-/blob/main/Image/%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202024-03-02%20222402.png)
